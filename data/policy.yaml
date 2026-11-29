@@ -1,6 +1,24 @@
 - year: '2026'
-  count: 19 items
+  count: 21 items
   items:
+  - date: Nov 6, 2026
+    title: Comments on DHCF's Proposed Rule for Medicaid Services for Incarcerated Youth
+    by: Youth Justice Project
+    type: Public comment
+    tags:
+    - Behavioral health
+    - Reentry
+    url: docs/2026-11-06-yjp-dhcf-medicaid-comments.pdf
+    external: true
+  - date: Oct 27, 2026
+    title: B26-0671 and the Juvenile Presumption of Pretrial Detention
+    by: Joshua Miller · Open City Advocates
+    type: Testimony
+    tags:
+    - Legislation
+    - Public safety
+    url: docs/2026-10-27-pretrial-detention-testimony.html
+    external: false
   - date: Oct 7, 2026
     title: Roundtable on DYRS's Fifth Rulemaking on Community Placement
     by: Whitney Louchheim · Open City Advocates
